@@ -1,0 +1,17 @@
+{
+  "name": "sendy-sdk-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sendy SDK packages for TypeScript, Python, and Rust.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/typescript"
+  ],
+  "scripts": {
+    "build": "npm run build -w @mvritz/sendy-sdk",
+    "typecheck": "npm run typecheck -w @mvritz/sendy-sdk"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

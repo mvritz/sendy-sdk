@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sendy-sdk"
+version = "0.1.0"
+description = "Python SDK for the Sendy API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "Sendy" }
+]
+keywords = ["sendy", "solana", "sdk"]
+dependencies = [
+  "httpx>=0.27,<1",
+  "python-socketio[client]>=5.11,<6"
+]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2",
+  "twine>=5.0",
+  "ruff>=0.5"
+]
+
+[project.urls]
+Homepage = "https://sendy.lol"
+Documentation = "https://sendy.lol/docs"
+Repository = "https://github.com/mvritz/sendy-sdk"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sendy_sdk"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

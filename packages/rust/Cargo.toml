@@ -1,0 +1,26 @@
+[package]
+name = "sendy-sdk"
+version = "0.1.0"
+edition = "2021"
+description = "Rust SDK for the Sendy API."
+license = "MIT"
+repository = "https://github.com/mvritz/sendy-sdk"
+homepage = "https://sendy.lol"
+documentation = "https://sendy.lol/docs"
+keywords = ["sendy", "solana", "sdk"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[features]
+default = []
+streaming = ["dep:rust_socketio"]
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rust_socketio = { version = "0.6", optional = true, features = ["async"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+url = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal"] }
