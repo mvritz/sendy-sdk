@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@mvritz/sendy-sdk">
-    <img alt="npm version" src="https://img.shields.io/npm/v/@mvritz/sendy-sdk?style=for-the-badge&logo=npm&color=CB3837" />
+    <img alt="npm version" src="https://img.shields.io/npm/v/%40mvritz%2Fsendy-sdk?style=for-the-badge&amp;logo=npm&amp;color=CB3837" />
   </a>
   <a href="https://pypi.org/project/sendy-sdk/">
-    <img alt="PyPI version" src="https://img.shields.io/pypi/v/sendy-sdk?style=for-the-badge&logo=pypi&color=3775A9" />
+    <img alt="PyPI version" src="https://img.shields.io/pypi/v/sendy-sdk?style=for-the-badge&amp;logo=pypi&amp;color=3775A9" />
   </a>
   <a href="https://crates.io/crates/sendy-sdk">
-    <img alt="crates.io version" src="https://img.shields.io/crates/v/sendy-sdk?style=for-the-badge&logo=rust&color=DEA584" />
+    <img alt="crates.io version" src="https://img.shields.io/crates/v/sendy-sdk?style=for-the-badge&amp;logo=rust&amp;color=DEA584" />
   </a>
   <a href="./LICENSE">
     <img alt="license" src="https://img.shields.io/badge/license-MIT-111827?style=for-the-badge" />
